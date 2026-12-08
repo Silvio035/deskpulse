@@ -1,0 +1,10 @@
+{
+  "ts": 1796745600000,
+  "usage": 68.0,
+  "name": "NVIDIA GeForce RTX 4070",
+  "temp": 72.0,
+  "vram_used_gb": 7.1,
+  "vram_total_gb": 12.0,
+  "clock_mhz": 2475,
+  "power_w": 145
+}

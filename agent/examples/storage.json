@@ -1,0 +1,7 @@
+{
+  "ts": 1796745600000,
+  "drives": [
+    { "name": "C:", "label": "System", "used_gb": 412.0, "total_gb": 1000.0 },
+    { "name": "D:", "label": "Projects", "used_gb": 1610.0, "total_gb": 2000.0 }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "ts": 1796745600000,
+  "model": "claude-opus-5-5",
+  "periods": {
+    "session": { "input": 182000, "output": 41000, "cache_read": 546000 },
+    "today": { "input": 968000, "output": 272000 },
+    "week": { "input": 5400000, "output": 1310000 },
+    "month": { "input": 21800000, "output": 5100000, "cost_usd": 189.2 }
+  },
+  "previous": {
+    "today": { "input": 1100000, "output": 280000 },
+    "week": { "input": 6100000, "output": 1500000 },
+    "month": { "input": 19000000, "output": 4700000 }
+  },
+  "by_model": {
+    "today": {
+      "claude-opus-5-5": { "input": 690000, "output": 196000 },
+      "claude-sonnet-5-5": { "input": 278000, "output": 76000 }
+    }
+  },
+  "hourly_today": [
+    { "input": 0, "output": 0 }, { "input": 0, "output": 0 }, { "input": 0, "output": 0 },
+    { "input": 0, "output": 0 }, { "input": 0, "output": 0 }, { "input": 0, "output": 0 },
+    { "input": 0, "output": 0 }, { "input": 0, "output": 0 }, { "input": 0, "output": 0 },
+    { "input": 120000, "output": 30000 }, { "input": 180000, "output": 46000 },
+    { "input": 150000, "output": 41000 }, { "input": 90000, "output": 22000 },
+    { "input": 0, "output": 0 }, { "input": 210000, "output": 60000 },
+    { "input": 218000, "output": 73000 }
+  ]
+}
